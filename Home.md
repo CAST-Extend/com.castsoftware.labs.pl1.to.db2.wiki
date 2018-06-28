@@ -23,20 +23,23 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provide automated configuration for PLI to DB2 link creation.
+This extension provides automated configuration for PLI to DB2 link creation.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
 When your Mainframe application contains PL/1 programs accessing DB2 for z/OS database.
 The following pattern is supported:    
-- PL1 DCLGEN is delivered, and SQL Analyzer is used to analyse the DDL.
+- PL1 DCLGEN are delivered, and SQL Analyzer is used to analyse the DDL.
 
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 7.3.6 to 8.2.11 and 8.3.4, and will be also in future versions.
-It relies on Extension SDK.
+It relies on Extension SDK.    
+Furthermore, it has been tested with:    
+- PLI Analyzer v1.0.5    - however, DCLGEN files must preprocessed by PLI Analyzer v1.0.2 or lower.
+- SQL Analyzer v2.3.2    
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
@@ -58,10 +61,14 @@ Once registered, this extension is integrated to the normal process of CAST anal
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
-none.        
-Perform a normal SQL Analyzer analysis for the SQL part
-Perform a normal PL/1 analysis (Product extension) for the PL/1 part.
-Make sure DCLGEN copies are delivered.
+ 
+Perform a normal SQL Analyzer analysis for the SQL part.    
+Perform a normal PL/1 analysis (Product extension) for the PL/1 part.    
+Make sure DCLGEN copies are delivered.    
+Proprocess the DCLGEN as follow:    
+copy files in C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.pl1.1.0.2\**TOOLS\PL1_Pre-Processor\input**, and run launch.bat.     
+deliver and analyze the files generated in **output** folder.     
+
 
 <a name="Analysis"></a>
 ## Analysis processing
