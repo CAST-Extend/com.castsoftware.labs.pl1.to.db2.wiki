@@ -64,7 +64,12 @@ Once registered, this extension is integrated to the normal process of CAST anal
  
 Perform a normal SQL Analyzer analysis for the SQL part.    
 Perform a normal PL/1 analysis (Product extension) for the PL/1 part.    
-Make sure DCLGEN copies are delivered.    
+Make sure DCLGEN copies are delivered: Get DCLGEN generated from IBM DB2® Interactive (DB2I) Defaults Panel 1 as follow : 
+[How to Select Language During Creating DCLGEN](https://srinimf.com/2016/11/03/how-to-select-language-during-creating-dclgen/)    
+or    
+[DB2I Defaults Panel 1 (IBM DB2 10 for z/OS)  ](https://www.ibm.com/support/knowledgecenter/en/SSEPEK_10.0.0/apsg/src/tpc/db2z_db2defaultspanel1.html)      
+This generates one file per table.    
+
 Proprocess the DCLGEN as follow:    
 copy files in C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.pl1.1.0.2\\**TOOLS\PL1_Pre-Processor\input**, and run launch.bat.     
 deliver and analyze the files generated in **output** folder.     
