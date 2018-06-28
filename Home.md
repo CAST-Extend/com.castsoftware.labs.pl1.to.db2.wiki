@@ -93,7 +93,7 @@ New links will be created.
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
-TOBE
+![Sample graphical view](https://github.com/CAST-Extend/com.castsoftware.labs.pl1.to.db2/blob/master/GV_links.png?raw=true)
 
 <a name="rules"></a>
 ## List of quality rules
