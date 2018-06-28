@@ -64,15 +64,15 @@ Once registered, this extension is integrated to the normal process of CAST anal
  
 Perform a normal SQL Analyzer analysis for the SQL part.    
 Perform a normal PL/1 analysis (Product extension) for the PL/1 part.    
-Make sure DCLGEN copies are delivered: Get DCLGEN generated from IBM DB2® Interactive (DB2I) Defaults Panel 1 as follow : 
+Make sure DCLGEN copies are delivered: Get DCLGEN generated from IBM DB2® Interactive (DB2I) Defaults Panel 1 as follow :     
 [How to Select Language During Creating DCLGEN](https://srinimf.com/2016/11/03/how-to-select-language-during-creating-dclgen/)    
 or    
 [DB2I Defaults Panel 1 (IBM DB2 10 for z/OS)  ](https://www.ibm.com/support/knowledgecenter/en/SSEPEK_10.0.0/apsg/src/tpc/db2z_db2defaultspanel1.html)      
 This generates one file per table.    
 
-Proprocess the DCLGEN as follow:    
-copy files in C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.pl1.1.0.2\\**TOOLS\PL1_Pre-Processor\input**, and run launch.bat.     
-deliver and analyze the files generated in **output** folder.     
+Preprocess the DCLGEN as follow:    
+**copy** files in C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.pl1.1.0.2\\**TOOLS\PL1_Pre-Processor\input**, and **run** launch.bat.     
+**deliver** and **analyze** the files generated in **output** folder.     
 
 
 <a name="Analysis"></a>
@@ -80,7 +80,7 @@ deliver and analyze the files generated in **output** folder.
 
 Analysis will be conducted as follow:       
 At End of analysis (PL1 Universal Analyzer + SQL Analyzer) + any other analysis unit, the Extension point End Application is launched.     
-There the com.castsoftware.labs.pl1.to.db2 extension will link PL1 PLC DB2 table and SQL Analyzer Table and View objects of same name.
+There, the com.castsoftware.labs.pl1.to.db2 extension will link PLC DB2 Table and SQL Analyzer Table / View objects of same name.
 
 <a name="Checks"></a>
 ## Checks to be performed upon analysis
@@ -91,11 +91,16 @@ PLI analyzer log : responsible to create the PLC DB2 table objects
 SQL Analyzer : responsible to create the Table and View objects      
 Application Extension log : responsible to create the links. This log is stored in LISA folder.
 
-In order to check for presence of PLC DB2 Table objects, view Analysis Content for PLI analysis Unit.    
+In order to check for presence of PLC DB2 Table objects, view Analysis Unit Content for PLI Analysis Unit.    
 When DCLGEN have been delivered , preprocessed and analyzed correctly, the result should be as follow:     
 
 ![PLC DB2 Table](https://github.com/CAST-Extend/com.castsoftware.labs.pl1.to.db2/blob/master/PL1_AU_content.png?raw=true)
 
+
+In case of absence of PLC DB2 Table objects, following should be checked:     
+DCLGEN files delivered at all ?    
+DCLGEN files preprocesssed ? a proper begin tag BEGIN_PLC(TABLE123), and end tag END_PLC(TABLE123) should be present.     
+DCLGEN files analyzed correctly ?     
 
 <a name="expect"></a>
 # What results can you expect?
