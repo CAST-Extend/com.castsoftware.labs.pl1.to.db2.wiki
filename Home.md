@@ -74,17 +74,22 @@ deliver and analyze the files generated in **output** folder.
 ## Analysis processing
 
 Analysis will be conducted as follow:       
-At End of analysis (PL1 Universal Analyzer + SQL Analyzer) + any other analysis unit, the Extension point End Application is launched.
+At End of analysis (PL1 Universal Analyzer + SQL Analyzer) + any other analysis unit, the Extension point End Application is launched.     
 There the com.castsoftware.labs.pl1.to.db2 extension will link PL1 PLC DB2 table and SQL Analyzer Table and View objects of same name.
 
 <a name="Checks"></a>
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
-* Check the logs described below:
-PLI analyzer log : responsible to create the PLC DB2 table objects
-SQL Analyzer : responsible to create the Table and View objects   
+* Check the logs described below:     
+PLI analyzer log : responsible to create the PLC DB2 table objects     
+SQL Analyzer : responsible to create the Table and View objects      
 Application Extension log : responsible to create the links. This log is stored in LISA folder.
+
+In order to check for presence of PLC DB2 Table objects, view Analysis Content for PLI analysis Unit.    
+When DCLGEN have been delivered , preprocessed and analyzed correctly, the result should be as follow:     
+
+![PLC DB2 Table](https://github.com/CAST-Extend/com.castsoftware.labs.pl1.to.db2/blob/master/PL1_AU_content.png?raw=true)
 
 
 <a name="expect"></a>
