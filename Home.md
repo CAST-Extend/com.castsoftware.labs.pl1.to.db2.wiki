@@ -66,7 +66,7 @@ Perform a normal SQL Analyzer analysis for the SQL part.
 Perform a normal PL/1 analysis (Product extension) for the PL/1 part.    
 Make sure DCLGEN copies are delivered.    
 Proprocess the DCLGEN as follow:    
-copy files in C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.pl1.1.0.2\**TOOLS\PL1_Pre-Processor\input**, and run launch.bat.     
+copy files in C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.pl1.1.0.2\\**TOOLS\PL1_Pre-Processor\input**, and run launch.bat.     
 deliver and analyze the files generated in **output** folder.     
 
 
