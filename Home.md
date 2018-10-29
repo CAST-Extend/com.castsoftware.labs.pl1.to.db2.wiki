@@ -5,21 +5,21 @@ The extension is published under GNU LGPL v3 open source license
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
-- [CAST AIP versions compatibility](#AIPcompatibility)
-- [Supported DBMS servers](#SupportedDBMS)
-- [Configuration instructions](#Configuration)
+- [CAST AIP versions compatibility](#aipcompatibility)
+- [Supported DBMS servers](#supporteddbms)
+- [Configuration instructions](#configuration)
 - [Operation instructions](#Operation)
    - [Source preparation and analysis configuration instructions](#preparation)
-   - [Analysis processing](#Analysis)
-   - [Checks to be performed upon analysis](#Checks)
+   - [Analysis processing](#analysis)
+   - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
-- [Limitations and potential enhancements](#Limitations)
-- [Release Notes](#RN)
+- [Limitations and potential enhancements](#limitations)
+- [Release Notes](#rn)
 
 <a name="introduction"></a>
 # Introduction 
@@ -32,7 +32,7 @@ The following pattern is supported:
 - PL1 DCLGEN are delivered, and SQL Analyzer is used to analyse the DDL.
 
 
-<a name="AIPcompatibility"></a>
+<a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 7.3.6 to 8.2.11 and 8.3.4, and will be also in future versions.
@@ -41,7 +41,7 @@ Furthermore, it has been tested with:
 - PLI Analyzer v1.0.5    - however, DCLGEN files must preprocessed by PLI Analyzer v1.0.2 or lower.
 - SQL Analyzer v2.3.2    
 
-<a name="SupportedDBMS"></a>
+<a name="supporteddbms"></a>
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
@@ -51,12 +51,12 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
 
-<a name="Configuration"></a>
+<a name="configuration"></a>
 # Configuration instructions
 
 Once registered, this extension is integrated to the normal process of CAST analysis.
 
-<a name="Operation"></a>
+<a name="operation"></a>
 # Operation instructions
 
 <a name="preparation"></a>
@@ -75,14 +75,14 @@ Preprocess the DCLGEN as follow:
 **deliver** and **analyze** the files generated in **output** folder.     
 
 
-<a name="Analysis"></a>
+<a name="analysis"></a>
 ## Analysis processing
 
 Analysis will be conducted as follow:       
 At End of analysis (PL1 Universal Analyzer + SQL Analyzer) + any other analysis unit, the Extension point End Application is launched.     
 There, the com.castsoftware.labs.pl1.to.db2 extension will link PLC DB2 Table and SQL Analyzer Table / View objects of same name.
 
-<a name="Checks"></a>
+<a name="checks"></a>
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
@@ -122,18 +122,18 @@ New links will be created.
 none
 
 
-<a name="KnownIssues"></a>
+<a name="knownIssues"></a>
 # Known issues
 
 - none
 
-<a name="Limitations"></a>
+<a name="limitations"></a>
 # Limitations and potential enhancements
 
 - Pattern for no DCLGEN is not managed
 - Pattern for DCLGEN but DB2 for z/OS Analyzer (till AIP 8.2.x) is not managed
 
-<a name="RN"></a>
+<a name="rn"></a>
 # Release Notes
 
 ## Version 2.1.0 Release Notes
